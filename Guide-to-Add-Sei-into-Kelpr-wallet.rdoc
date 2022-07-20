@@ -1,6 +1,6 @@
 - Open Keplr wallet, then right to icon => Inspect
 
-https://user-images.githubusercontent.com/91453629/179946897-67f6afec-8309-4df4-bf78-ff49723787b2.png
+https://user-images.githubusercontent.com/91453629/179954983-6b3e641b-ef72-4422-987b-6a8377489152.png
 
 
 - a popoup will be displayed, then select **Console **
