@@ -4,7 +4,7 @@
 
 2. a popoup will be displayed, then select **Console **
 
-![image](https://user-images.githubusercontent.com/91453629/179947421-dd0464bf-8293-4008-b245-1e5103702cd3.png)
+![image](https://user-images.githubusercontent.com/91453629/179948655-a47cb9aa-9d28-4da3-a71e-ed1e6bb31cc6.png)
 
 3. Copy below text, remember to edit to your RPC and API, then copy to Console tab
 
