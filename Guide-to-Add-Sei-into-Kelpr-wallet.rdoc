@@ -1,11 +1,10 @@
 - Open Keplr wallet, then right to icon => Inspect
 
-https://user-images.githubusercontent.com/91453629/179954983-6b3e641b-ef72-4422-987b-6a8377489152.png
-
+https://user-images.githubusercontent.com/91453629/179955178-a5273643-c933-4e0b-a17d-ab640493452c.png
 
 - a popoup will be displayed, then select **Console **
 
-https://user-images.githubusercontent.com/91453629/179950804-76da3476-9c28-435a-9cfb-151f5ff17bb4.png
+https://user-images.githubusercontent.com/91453629/179954983-6b3e641b-ef72-4422-987b-6a8377489152.png
 
 
 - Copy below text, remember to edit to your RPC and API according your IP, then copy to Console tab and Press Enter
