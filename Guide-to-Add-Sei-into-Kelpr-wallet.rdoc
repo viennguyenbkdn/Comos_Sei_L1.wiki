@@ -8,7 +8,7 @@ https://user-images.githubusercontent.com/91453629/179954983-6b3e641b-ef72-4422-
 
 
 - Copy below text, remember to edit to your RPC and API according your IP, then copy to Console tab and Press Enter
-[Example_Script_add_sei-to_KELPR.txt](https://github.com/viennguyenbkdn/Comos_Sei_L1/files/9156073/Example_Script_add_sei-to_KELPR.txt)
+// Script: https://github.com/viennguyenbkdn/Comos_Sei_L1/files/9156073/Example_Script_add_sei-to_KELPR.txt
 
     window.keplr.experimentalSuggestChain({
     chainId: "atlantic-1",
