@@ -9,7 +9,6 @@ https://user-images.githubusercontent.com/91453629/179954983-6b3e641b-ef72-4422-
 
 - Copy below text, remember to edit to your RPC and API according your IP, then copy to Console tab and Press Enter
 
-
     window.keplr.experimentalSuggestChain({
     chainId: "atlantic-1",
     chainName: "sei testnet",
